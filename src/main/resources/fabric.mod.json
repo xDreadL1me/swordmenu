@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "swordmenu",
+  "version": "1.0.0",
+  "name": "Sword Menu",
+  "description": "Меню скинов мечей, катан и геплов на Right Shift",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.swordmenu.SwordMenuClient"
+    ]
+  },
+  "mixins": [
+    "swordmenu.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
